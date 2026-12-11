@@ -25,7 +25,7 @@ Welcome to the official repository of formal mathematical papers resolving chron
 * **English Title:** *Discrete modeling, error bounding, and asymptotic analysis of narrative chronology in animated serial systems: The My Little Pony Case*
 * **Spanish Title:** *Modelado discreto, acotamiento de error y análisis asintótico de la cronología narrativa en sistemas seriales animados: El caso My Little Pony*
 * **MSC 2020:** 39A12, 00A06, 91D99, 37N99
-* **Key Result:** Establishes exact character ages across 222 episodes using partial sums and Heaviside step operators, strictly bounding linear approximation error at $\frac{23}{74} \approx 0.3108$ years.
+* **Key Result:** Establishes exact character ages across 222 episodes using partial sums and Heaviside step operators, strictly bounding linear approximation error at  $\frac{23}{74} \approx 0.3108$  years.
 * **Links:** https://doi.org/10.5281/zenodo.24881236
 
 ### 4. Equestrian Macroeconomics & The Cuellar Theorem for the Bit
@@ -33,7 +33,7 @@ Welcome to the official repository of formal mathematical papers resolving chron
 * **Spanish Title:** *[Modelación algebraica endógena del tipo de cambio,
 desgaste productivo y paridad de poder adquisitivo en
 economías de ficción: el Teorema de Cuellar]*
-* **MSC 2020:** 91B02, 91B50, 91B64 *(Ajusta si usaste otros códigos MSC)*
+* **MSC 2020:** 91B02, 91B50, 91B64.
 * **Key Result:** Introduces the **Cuellar Theorem**, resolving the purchasing power and monetary valuation paradox of the Equestrian Bit across canon transactions through formal macroeconomic modeling.
 * **Links:**  https://doi.org/10.5281/zenodo.24880009
   
