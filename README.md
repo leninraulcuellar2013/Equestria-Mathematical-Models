@@ -40,5 +40,5 @@ economías de ficción: el Teorema de Cuellar]*
 ---
 
 ## 🔗 Academic & Social Profiles
-* **ORCID:** 0009-0005-8275-1514.org
+* **ORCID:** 0009-0005-8275-1514
 * **License:** Creative Commons Attribution-NonCommercial-NoDerivatives 4.0 International (CC BY-NC-ND 4.0)
