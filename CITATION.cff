@@ -1,0 +1,61 @@
+cff-version: 1.2.0
+message: "If you use these mathematical models or research papers in your work, please cite them using the metadata below."
+type: software
+title: "Equestria-Mathematical-Models: Formal Mathematical Models Applied to My Little Pony (G4 & G5)"
+authors:
+  - family-names: "Cuellar García"
+    given-names: "Lenin Raúl"
+    orcid: "https://orcid.org"
+    email: "leninraulcuellar2013@gmail.com"
+    affiliation: "Independent Researcher"
+repository-code: "https://github.com"
+license: CC-BY-NC-ND-4.0
+keywords:
+  - applied mathematics
+  - stochastic processes
+  - spectral graph theory
+  - computational narratology
+  - fractional product
+  - entropic coupling
+  - My Little Pony
+references:
+  - type: article
+    title: "On stochastic modeling, asymptotic regimes, and the expected natality time of alicorns in Equestria"
+    authors:
+      - family-names: "Cuellar García"
+        given-names: "Lenin Raúl"
+        orcid: "https://orcid.org"
+    year: 2026
+    doi: "10.5281/zenodo.24899651"
+  - type: article
+    title: "Combinatorial optimization, algebraic connectivity, and spectral topology of social networks in narrative systems: The Cutie Map Model"
+    authors:
+      - family-names: "Cuellar García"
+        given-names: "Lenin Raúl"
+        orcid: "https://orcid.org"
+    year: 2026
+    doi: "10.5281/zenodo.24883142"
+  - type: article
+    title: "Discrete modeling, error bounding, and asymptotic analysis of narrative chronology in animated serial systems: The My Little Pony Case"
+    authors:
+      - family-names: "Cuellar García"
+        given-names: "Lenin Raúl"
+        orcid: "https://orcid.org"
+    year: 2026
+    doi: "10.5281/zenodo.24881236"
+  - type: article
+    title: "Endogenous algebraic modeling of exchange rates, productive wear, and purchasing power parity in fictional economies: Cuellar's Theorem"
+    authors:
+      - family-names: "Cuellar García"
+        given-names: "Lenin Raúl"
+        orcid: "https://orcid.org"
+    year: 2026
+    doi: "10.5281/zenodo.24880009"
+  - type: article
+    title: "Analytical Modeling of Identity Emergence, Entropic Coupling, and Demographic Differentiation: The Cutie Mark Attainment Index"
+    authors:
+      - family-names: "Cuellar García"
+        given-names: "Lenin Raúl"
+        orcid: "https://orcid.org"
+    year: 2026
+    doi: "10.5281/zenodo.25138292"
