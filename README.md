@@ -40,7 +40,7 @@ Welcome to the official repository of formal mathematical papers resolving chron
 * **Spanish Title:** *Modelación analítica de la emergencia de identidad, acoplamiento entrópico y diferenciación demográfica: El Índice de Obtención de Cutie Mark*
 * **MSC 2020:** 00A06, 97M10, 62P25, 94A17
 * **Key Result:** Couples a square-root-damped fractional product ($L$) with a provincial entropic resonance factor ($1 - \ln E$), proving strict boundedness $\rho \in [0, 1)$, strict concavity with respect to talent, Frullani integral representations, and suppression of premature saturation in large urban populations.
-* **Links:** https://doi.org/10.5281/zenodo.25138292
+* **Links:** https://doi.org/10.5281/zenodo.25169431
 
 ---
 
