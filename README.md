@@ -36,7 +36,13 @@ economías de ficción: el Teorema de Cuellar]*
 * **MSC 2020:** 91B02, 91B50, 91B64.
 * **Key Result:** Introduces the **Cuellar Theorem**, resolving the purchasing power and monetary valuation paradox of the Equestrian Bit across canon transactions through formal macroeconomic modeling.
 * **Links:**  https://doi.org/10.5281/zenodo.24880009
-  
+
+  ### 5. Identity Emergence & The Cutie Mark Attainment Index
+* **English Title:** *Analytical Modeling of Identity Emergence, Entropic Coupling, and Demographic Differentiation: The Cutie Mark Attainment Index*
+* **Spanish Title:** *Modelación analítica de la emergencia de identidad, acoplamiento entrópico y diferenciación demográfica: El Índice de Obtención de Cutie Mark*
+* **MSC 2020:** 00A06, 97M10, 62P25, 94A17
+* **Key Result:** Couples a square-root-damped fractional product ($L$) with a provincial entropic resonance factor ($1 - \ln E$), proving strict boundedness $\rho \in [0, 1)$, strict concavity with respect to talent, Frullani integral representations, and suppression of premature saturation in large urban populations.
+* **Links:** https://doi.org/10.5281/zenodo.25138292
 ---
 
 ## 🔗 Academic & Social Profiles
