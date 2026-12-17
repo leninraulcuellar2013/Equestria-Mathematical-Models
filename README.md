@@ -12,7 +12,7 @@ Welcome to the official repository of formal mathematical papers resolving chron
 * **Spanish Title:** *Sobre la modelación estocástica, los regímenes asintóticos y el tiempo esperado de natalidad de alicornios en Equestria*
 * **MSC 2020:** 60G55, 62P25, 92D25
 * **Key Result:** Models natural alicorn births as a homogeneous Poisson process ($\hat{\lambda} \approx 7.14 \times 10^{-4}\text{ years}^{-1}$), proving a 1,400-year return period and a 75.15% probability of zero native births during the G4–G5 transition.
-* **Links:** https://doi.org/10.5281/zenodo.24899651
+* **Links:** https://doi.org/10.5281/zenodo.25339964
 
 ### 2. Spectral Graph Theory & The Cutie Map
 * **English Title:** *Combinatorial optimization, algebraic connectivity, and spectral topology of social networks in narrative systems: The Cutie Map Model*
