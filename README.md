@@ -48,7 +48,7 @@ Welcome to the official repository of formal mathematical papers resolving chron
 * **Spanish Title:** *Acoplamiento armónico celeste, resonancia entrópica y bifurcación afectiva: Modelación analítica de la mecánica orbital y la afinidad interpersonal en My Little Pony: Friendship is Magic*
 * **MSC 2020:** `00A06`, `34D20`, `91D30`, `94A17`
 * **Key Result:** Couples a celestial harmonic phase-opposition operator (ℰ<sub>cel</sub>) with a logistic-entropic probability function (P<sub>amor</sub>), proving thermal invariance under unilateral stewardship, 𝒞<sup>∞</sup> smoothness, strict probabilistic boundedness P<sub>amor</sub> ∈ (0, 1), and suppression of false positives in institutional friendships.
-* **Links:** [DOI: 10.5281/zenodo.25461976](https://doi.org)
+* **Links:** https://doi.org/10.5281/zenodo.25461976
 ---
 
 ## 🔗 Academic & Social Profiles
