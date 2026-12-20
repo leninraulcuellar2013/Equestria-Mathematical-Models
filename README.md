@@ -42,6 +42,13 @@ Welcome to the official repository of formal mathematical papers resolving chron
 * **Key Result:** Couples a square-root-damped fractional product ($L$) with a provincial entropic resonance factor ($1 - \ln E$), proving strict boundedness $\rho \in [0, 1)$, strict concavity with respect to talent, Frullani integral representations, and suppression of premature saturation in large urban populations.
 * **Links:** https://doi.org/10.5281/zenodo.25169431
 
+### 6. Celestial Harmonic Coupling & Affective Bifurcation
+* **English Title:** *Celestial Harmonic Coupling, Entropic Resonance, and Affective Bifurcation: Analytical Modeling of Orbital Mechanics and Interpersonal Affinity in My Little Pony: Friendship is Magic*
+* **Spanish Title:** *Acoplamiento armónico celeste, resonancia entrópica y bifurcación afectiva: Modelación analítica de la mecánica orbital y la afinidad interpersonal en My Little Pony: Friendship is Magic*
+* **MSC 2020:** 00A06, 34D20, 91D30, 94A17
+* **Key Result:** Couples a celestial harmonic phase-opposition operator ($\mathcal{E}_{\mathrm{cel}}$) with a logistic-entropic probability function ($P_{\mathrm{amor}}$), proving thermal invariance under unilateral stewardship, $\mathcal{C}^{\infty}$ smoothness, strict probabilistic boundedness $P_{\mathrm{amor}} \in (0, 1)$, and suppression of false positives in institutional friendships.
+* **Links:** https://doi.org/10.5281/zenodo.25461976
+
 ---
 
 ## 🔗 Academic & Social Profiles
